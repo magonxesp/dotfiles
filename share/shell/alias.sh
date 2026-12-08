@@ -14,3 +14,6 @@ alias neofetchl="neofetch --disable theme icons memory resolution wm terminal cp
 alias github-configure-local-profile="git config --local user.email 'janma.360@gmail.com' && git config --local user.name 'MagonxESP'"
 alias github-configure-global-profile="git config --global user.email 'janma.360@gmail.com' && git config --global user.name 'MagonxESP'"
 alias time-ps="/usr/bin/time -f \"Memory=%K Average Memory=%M elapsed=%E cpu.sys=%S user=%U\""
+
+# alias for non dotfiles related scripts
+alias flac-alac="$DOTFILES_ROOT_DIRECTORY/share/scripts/flac-alac.sh"
